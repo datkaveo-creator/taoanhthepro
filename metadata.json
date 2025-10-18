@@ -1,0 +1,5 @@
+{
+  "name": "TẠO ẢNH THẺ THẦY HỒ TẤN ĐẠT",
+  "description": "An application to create professional ID photos from any picture using AI. Users can upload an image to customize gender, expression, attire, hairstyle, background, and print size to generate a new ID photo.",
+  "requestFramePermissions": []
+}
